@@ -1,0 +1,32 @@
+nohup: ignoring input
+Server listening on port 5000
+Connected to MongoDB
+Registration error: Error: User validation failed: email: Path `email` is invalid (probe_register_$(date +%s)@example.com).
+    at ValidationError.inspect (/home/ip/Documents/buyer interface/server/node_modules/mongoose/lib/error/validation.js:50:26)
+    at formatValue (node:internal/util/inspect:887:19)
+    at inspect (node:internal/util/inspect:409:10)
+    at formatWithOptionsInternal (node:internal/util/inspect:2579:40)
+    at formatWithOptions (node:internal/util/inspect:2441:10)
+    at console.value (node:internal/console/constructor:345:14)
+    at console.error (node:internal/console/constructor:412:61)
+    at /home/ip/Documents/buyer interface/server/index.js:134:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  errors: {
+    email: ValidatorError: Path `email` is invalid (probe_register_$(date +%s)@example.com).
+        at validate (/home/ip/Documents/buyer interface/server/node_modules/mongoose/lib/schematype.js:1365:13)
+        at SchemaType.doValidate (/home/ip/Documents/buyer interface/server/node_modules/mongoose/lib/schematype.js:1349:7)
+        at /home/ip/Documents/buyer interface/server/node_modules/mongoose/lib/document.js:3004:18
+        at process.processTicksAndRejections (node:internal/process/task_queues:85:11) {
+      properties: [Object],
+      kind: 'regexp',
+      path: 'email',
+      value: 'probe_register_$(date +%s)@example.com',
+      reason: undefined,
+      [Symbol(mongoose:validatorError)]: true
+    }
+  },
+  _message: 'User validation failed'
+}
+New buyer registered: { name: 'hello1', email: 'abc@gmail.com', phone: '4545454545' }
+Login attempt for identifier: abc@gmail.com
+Login successful for user: abc@gmail.com
